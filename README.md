@@ -35,7 +35,7 @@ Seng Gabrielle
 *Défis :*
 
   - All in sur l'expérience utilisateur.
-  - Bug dans la matrice.
+  - Bug dans la matrice : PAS FAIT.
   - Casse-site.
   - Description Produit Caméléon (Smart description)
   - Le pingouin prend la page !
@@ -150,13 +150,7 @@ Défi par CESI.
 *"Intégrez volontairement dans votre application une ou plusieurs incohérences discrètes mais identifiables."*
 
 <ins>*Implémentation :*</ins>
-
-  - Les buissons deviennent des arbres morts.
-  - Les animaux deviennent des prédateurs / images réalistes.
-  - Les animaux du casino meurent.
-  - Fissures dans le sol.
-  - Les bouts de code qui apparaissent par endroit.
-1 bombe correspond à un bug choisi aléatoirement parmi ceux décrits au-dessus. En tout, il y a 243 bombes donc 243 bugs possibles au maximum. 1 bombe génère un chiffre aléatoire entre 0 et 4, et ce chiffre va correspondre à l'indice dans une liste de liste d'anomalies et elle sera pioché au hasard.  
+Nous n'avons pas eu le temps de le faire, malheureusement.
 
 ---
 ***Casse-site***
