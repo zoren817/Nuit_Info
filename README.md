@@ -3,19 +3,28 @@
 **Le Musée du Futur**\
 Projet réalisé par la team GCC pas sorcier pour la Nuit de l'Info 2026.
 
+Accès direct via :\
 <ins>URL du site :</ins> <https://nuit-info.univ-brest.fr/~team1/>
 
-Un site au style **Stradew Valley** : la page d'accueil est une carte en pixel art où un pingouin se promène et peut découvrir 3 lieux : le *musée*, le *casino* et la *mine*.
+Un site au style **Stradew Valley** : la page d'accueil est une carte en pixel art où un pingouin se promène et peut découvrir 3 lieux : le *musée*, le *casino* et la *mine*. Des popups explicatives apparaissent pour expliquer le fonctionnement à chaque nouvelle page accédée par *Pingu*.
 
 Le musée expose des *oeuvres* : avancées technologiques, sociales ou culturelles apparues entre 2026 et 2046. Notre *Pingu* peut s'en approcher pour afficher les détails. 
 
 La mine fait jouer l'utilisateur à un jeu de démineur puis un jeu de casse-brique. 
 
-Le casino permet de jouer à des jeux : roulette et blackjack.
+Le casino permet de jouer à deux jeux : roulette et blackjack.
 
 ---
 **Auteurs**\
 **Team GCC Pas sorcier**
+
+Bougeard Kylian\
+Lelaizant--Ameno Justine\
+Lepont Nathan\
+Louarn Youenn\
+Mahé Enzo\
+Roussel Louise\
+Seng Gabrielle
 
 ---
 **Défis choisis**\
@@ -129,8 +138,8 @@ Défi par CGI.
 <ins>*Implémentation :*</ins>
 Le casino se trouve dans la serre en haut à gauche de la carte de l'accueil.\
 À l'intérieur, on retrouve deux jeux : une roulette et un blackjack, auxquels peut jouer *Pingu*.\
-Pour le blackjack : codé en partie par Claude. Les cartes sont inspirées du style Pokemon, avec les oeuvres du musée dedans.\
-Pour la roulette : 
+Pour le blackjack : codé en partie par Claude. Les cartes sont inspirées du style Pokemon, avec les oeuvres du musée sur chaque carte.\
+Pour la roulette : codé en partie par Claude. 
 
 ---
 ***Bug dans la matrice***
@@ -147,7 +156,7 @@ Défi par CESI.
   - Les animaux du casino meurent.
   - Fissures dans le sol.
   - Les bouts de code qui apparaissent par endroit.
-  
+1 bombe correspond à un bug choisi aléatoirement parmi ceux décrits au-dessus. En tout, il y a 243 bombes donc 243 bugs possibles au maximum. 1 bombe génère un chiffre aléatoire entre 0 et 4, et ce chiffre va correspondre à l'indice dans une liste de liste d'anomalies et elle sera pioché au hasard.  
 
 ---
 ***Casse-site***
@@ -205,7 +214,8 @@ Claude Code by Anthropic & DeepSeek.
 Pourquoi cette utilisation ?
   - Aide pour la migration des fichiers JSON vers PhpMyAdmin.
   - Aide pour certaines parties du code, des algos, création de templates pour ensuite pouvoir les utiliser et implémenter ce dont on avait besoin.
-  - Aide pour l'accessibilité des popups.
+  - Aide pour l'accessibilité audio des popups.
+  - Débug et tests.
 
 ---
 **Licence et crédits**\
