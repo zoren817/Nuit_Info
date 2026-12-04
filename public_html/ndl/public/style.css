@@ -1,0 +1,288 @@
+#body {
+    background-color: #c5edfa;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items:center;
+}
+
+#entete {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+h1 {
+    font-family: NSimSun;
+    font-size: 60px;
+}
+h2 {
+    font-family: NSimSun;
+    font-size: 45px;
+}
+
+#titre{
+
+    width: 100%;
+    height: 290px;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#colonne{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#sommaire {
+    list-style-type: none;
+    font-family: NSimSun;
+    width: 85%;
+    height: 22px;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+    align-items:center;
+    border:1px solid black;
+    background-color:#66b4f3;
+    border-radius: 5px;
+}
+
+#contenu {
+
+    font-size: 20px;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+
+#text {
+    width: 500px;
+}
+
+#accueil {
+    width: 100px;
+    text-align: center;
+    font-weight: bold;
+    background-color: #5da3ff;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: rgb(0, 47, 255);
+    color:white;
+    border-radius:5px;
+    transition: 1s;
+    transition:1s;
+  }
+
+#foot {
+    background-color: #bddaff;
+    width: 80%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid;
+    border-radius: 50px;
+}
+
+#montee {
+    width: 80%;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#imp {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#iles {
+    width: 75%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 10px;
+    }
+    h1 {
+        font-size:40px
+    }
+    img {
+        width: 25%;
+        height: 45%;
+    }
+    h2 {
+        font-size: 25px;
+    }
+    #text {
+        font-size: 75%;
+    }
+    #imp {
+        font-size: 10px;
+    }
+    #montee {
+        flex-direction: column;
+    }
+}
+
+#diapo {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+}
+
+#slides {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+#control {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+}
+
+#controlV2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+/* fenetre de jeu (la "camera") */
+#container {
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    position: relative;
+    overflow: hidden;
+}
+/* la carte complete, deplacee par le JS pour suivre le pingouin */
+#monde {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2000px;
+    height: 2000px;
+    background-image: url("img/background.png");
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+    will-change: transform;
+}
+#animate {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    background-image: url("img/pingu_face_1.png");
+    background-size: cover;
+}
+#jeu {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* barre du bas (retour + score) affichee par-dessus la carte */
+#jeu #montee {
+    position: fixed;
+    bottom: 10px;
+    left: 10%;
+    z-index: 10;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.75);
+}
+#bouton {
+    display: block;
+    width: 70px;
+    padding: 0.6em;
+    border-radius: 5px;
+    background:#9eedf7;
+    border: 1px solid #444;
+}
+#bouton2 {
+    display: block;
+    text-align: center;
+    width: 150px;
+    padding: 0.6em;
+    border-radius: 5px;
+    background:#9eedf7;
+    border: 1px solid #444;
+}
+
+#rescue {
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    background-image: url("img/noie.png");
+    background-size: cover;
+}
+
+#ui {
+    background-color:  #8adbfc;
+    border: 1px solid;
+    border-radius: 50px;
+    font-size: 20px;
+    width: 70%;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#uiui {
+    flex-direction:row;
+    align-items: center;
+}
+
+#album{
+    width: 100%;
+    height: 65px;
+    background-color: #a0e0f6;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#uno{
+    width: 80px;
+    height: 45px;
+    background-image: url("img/detruit.jpg");
+    background-size: cover;
+}
+#dos{
+    width: 80px;
+    height: 45px;
+    background-image: url("img/laboon.png");
+    background-size: cover;
+}
+#tres{
+    width: 80px;
+    height: 45px;
+    background-image: url("img/bato.webp");
+    background-size: cover;
+}

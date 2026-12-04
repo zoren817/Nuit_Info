@@ -1,0 +1,227 @@
+ERROR - 2026-12-03 19:32:35 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' in /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1706): CodeIgniter\Database\BaseConnection->query()
+#4 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1726): CodeIgniter\Database\BaseConnection->listTables()
+#5 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#8 /home/team/team1/public_html/ndl/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#10 /home/team/team1/public_html/ndl/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#11 /home/team/team1/public_html/ndl/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#12 /home/team/team1/public_html/ndl/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#13 /home/team/team1/public_html/ndl/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#14 /home/team/team1/public_html/ndl/spark(87): CodeIgniter\Boot::bootSpark()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' in /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1706): CodeIgniter\Database\BaseConnection->query()
+#3 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1726): CodeIgniter\Database\BaseConnection->listTables()
+#4 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists()
+#5 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#7 /home/team/team1/public_html/ndl/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#9 /home/team/team1/public_html/ndl/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#10 /home/team/team1/public_html/ndl/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#11 /home/team/team1/public_html/ndl/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#12 /home/team/team1/public_html/ndl/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#13 /home/team/team1/public_html/ndl/spark(87): CodeIgniter\Boot::bootSpark()
+#14 {main}
+ERROR - 2026-12-03 19:33:48 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' in /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1706): CodeIgniter\Database\BaseConnection->query()
+#4 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1726): CodeIgniter\Database\BaseConnection->listTables()
+#5 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#8 /home/team/team1/public_html/ndl/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#10 /home/team/team1/public_html/ndl/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#11 /home/team/team1/public_html/ndl/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#12 /home/team/team1/public_html/ndl/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#13 /home/team/team1/public_html/ndl/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#14 /home/team/team1/public_html/ndl/spark(87): CodeIgniter\Boot::bootSpark()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' in /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1706): CodeIgniter\Database\BaseConnection->query()
+#3 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1726): CodeIgniter\Database\BaseConnection->listTables()
+#4 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists()
+#5 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#7 /home/team/team1/public_html/ndl/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#9 /home/team/team1/public_html/ndl/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#10 /home/team/team1/public_html/ndl/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#11 /home/team/team1/public_html/ndl/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#12 /home/team/team1/public_html/ndl/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#13 /home/team/team1/public_html/ndl/spark(87): CodeIgniter\Boot::bootSpark()
+#14 {main}
+ERROR - 2026-12-03 19:34:28 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' in /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1706): CodeIgniter\Database\BaseConnection->query()
+#4 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1726): CodeIgniter\Database\BaseConnection->listTables()
+#5 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#8 /home/team/team1/public_html/ndl/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#10 /home/team/team1/public_html/ndl/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#11 /home/team/team1/public_html/ndl/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#12 /home/team/team1/public_html/ndl/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#13 /home/team/team1/public_html/ndl/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#14 /home/team/team1/public_html/ndl/spark(87): CodeIgniter\Boot::bootSpark()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' in /home/team/team1/public_html/ndl/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1706): CodeIgniter\Database\BaseConnection->query()
+#3 /home/team/team1/public_html/ndl/system/Database/BaseConnection.php(1726): CodeIgniter\Database\BaseConnection->listTables()
+#4 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists()
+#5 /home/team/team1/public_html/ndl/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#7 /home/team/team1/public_html/ndl/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 /home/team/team1/public_html/ndl/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#9 /home/team/team1/public_html/ndl/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#10 /home/team/team1/public_html/ndl/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#11 /home/team/team1/public_html/ndl/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#12 /home/team/team1/public_html/ndl/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#13 /home/team/team1/public_html/ndl/spark(87): CodeIgniter\Boot::bootSpark()
+#14 {main}
+CRITICAL - 2026-12-03 20:46:13 --> ParseError: syntax error, unexpected double-quoted string "></script>"
+[Method: GET, Route: village]
+in APPPATH/Views/village.php on line 6.
+ 1 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():237}()
+ 2 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Musee.php(40): view()
+ 4 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Musee->village()
+ 5 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-03 22:03:37 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: ";usee"
+[Method: GET, Route: ;usee]
+in SYSTEMPATH/Router/Router.php on line 766.
+ 1 SYSTEMPATH/Router/Router.php(217): CodeIgniter\Router\Router->checkDisallowedChars()
+ 2 SYSTEMPATH/CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 3 SYSTEMPATH/CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 4 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-03 22:32:47 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "muséé"
+[Method: GET, Route: mus%C3%A9%C3%A9]
+in SYSTEMPATH/Router/Router.php on line 766.
+ 1 SYSTEMPATH/Router/Router.php(217): CodeIgniter\Router\Router->checkDisallowedChars()
+ 2 SYSTEMPATH/CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 3 SYSTEMPATH/CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 4 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-03 22:32:53 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "muséé"
+[Method: GET, Route: mus%C3%A9%C3%A9]
+in SYSTEMPATH/Router/Router.php on line 766.
+ 1 SYSTEMPATH/Router/Router.php(217): CodeIgniter\Router\Router->checkDisallowedChars()
+ 2 SYSTEMPATH/CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 3 SYSTEMPATH/CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 4 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb()
+WARNING - 2026-12-03 23:15:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-03 23:17:08 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-03 23:17:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-03 23:17:59 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-03 23:19:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-03 23:19:24 --> ErrorException: Undefined array key 27
+[Method: GET, Route: demineur/tableau]
+in APPPATH/Views/demineur/tableau_demineur.php on line 32.
+ 1 APPPATH/Views/demineur/tableau_demineur.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(240): include('/home/team/team1/public_html/ndl/app/Views/demineur/tableau_demineur.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():237}()
+ 4 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Demineur.php(41): view()
+ 6 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Demineur->init_matrice()
+ 7 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb()
+WARNING - 2026-12-03 23:20:09 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-03 23:23:14 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-03 23:43:16 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-03 23:53:01 --> [DEPRECATED] Creation of dynamic property App\Controllers\Demineur::$data is deprecated in APPPATH/Controllers/Demineur.php on line 9.
+ 1 SYSTEMPATH/CodeIgniter.php(944): App\Controllers\Demineur->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
