@@ -105,7 +105,7 @@ ALTER TABLE oeuvres
   ADD categorie VARCHAR(20) NOT NULL DEFAULT 'ordinaire' AFTER titre;
 
 UPDATE oeuvres SET categorie = 'ordinaire' WHERE slug = 'chaussettes-rs100';
-UPDATE oeuvres SET categorie = 'technique' WHERE slug
+UPDATE oeuvres SET categorie = 'technique' WHERE slug = 'velo-gravel';
 ```
 
 **Licence et crédits**
