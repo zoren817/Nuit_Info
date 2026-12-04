@@ -3,13 +3,15 @@
 **Le Musée du Futur**\
 Projet réalisé par la team GCC pas sorcier pour la Nuit de l'Info 2026.
 
+<ins>URL du site :</ins> <https://nuit-info.univ-brest.fr/~team1/>
+
 Un site au style **Stradew Valley** : la page d'accueil est une carte en pixel art où un pingouin se promène et peut découvrir 3 lieux : le *musée*, le *casino* et la *mine*.
 
 Le musée expose des *oeuvres* : avancées technologiques, sociales ou culturelles apparues entre 2026 et 2046. Notre *Pingu* peut s'en approcher pour afficher les détails. 
 
-La mine fait jouer l'utilisateur à un jeu de démineur. 
+La mine fait jouer l'utilisateur à un jeu de démineur puis un jeu de casse-brique. 
 
-Le casino permet de jouer à des jeux.
+Le casino permet de jouer à des jeux : roulette et blackjack.
 
 ---
 **Auteurs**\
@@ -117,21 +119,52 @@ UPDATE oeuvres SET categorie = 'technique' WHERE slug = 'velo-gravel';
 ---
 **DEFIS**
 
-*All in sur l'expérience utilisateur*
+***All in sur l'expérience utilisateur***
 
-#AJOUTER ICI LES INFOS DU DEFI#
+Défi par CGI.
 
-*Bug dans la matrice*
+<ins>*Le défi :*</ins>
+*"Intégrez à votre projet de la Nuit de l'Info une fonctionnalité originale inspirée de l'univers du casino. Roulette, jetons, cartes, jackpot, bluff, probabilités... À vous de détourner ces mécaniques pour enrichir l'expérience de vos utilisateurs."*
 
-#AJOUTER ICI LES INFOS DU DEFI#
+<ins>*Implémentation :*</ins>
+Le casino se trouve dans la serre en haut à gauche de la carte de l'accueil.\
+À l'intérieur, on retrouve deux jeux : une roulette et un blackjack, auxquels peut jouer *Pingu*.\
+Pour le blackjack : codé en partie par Claude. Les cartes sont inspirées du style Pokemon, avec les oeuvres du musée dedans.\
+Pour la roulette : 
 
-*Casse-site*
+---
+***Bug dans la matrice***
 
-#AJOUTER ICI LES INFOS DU DEFI#
+Défi par CESI.
 
-*Description Produit Caméléon*
+<ins>*Le défi :*</ins>
+*"Intégrez volontairement dans votre application une ou plusieurs incohérences discrètes mais identifiables."*
 
-Défis par Décathlon. 
+<ins>*Implémentation :*</ins>
+
+  - Les buissons deviennent des arbres morts.
+  - Les animaux deviennent des prédateurs / images réalistes.
+  - Les animaux du casino meurent.
+  - Fissures dans le sol.
+  - Les bouts de code qui apparaissent par endroit.
+  
+
+---
+***Casse-site***
+
+Défi par Capgemini.
+
+<ins>*Le défi :*</ins>
+*"Créer votre propre interprétation du concept (revisiter le casse-brique). Que les briques représentent des éléments du site, des données, ou tout autre chose sortie de votre imagination, tout est permis. De même, libre à vous de rester fidèle aux codes du genre ou de les détourner complètement mais assurez-vous que votre réalisation n'intègre aucun contenu inapproprié ou offensant."*
+
+<ins>*Implémentation :*</ins>
+Un démineur a été créé en premier lieu, conçu pour forcément faire tomber l'utilisateur sur quelques bombes pour le finir. Une fois le démineur terminé, on accède au casse-brique. Le casse brique a été codé par Claude, et celui-ci a été prompté pour se creer une banque d'image à utiliser pour les briques.\
+Ces deux petits jeux implémentés dans le site sont connectés au défi *"Bug dans la matrice"*, et à chaque bombe explosée dans le démineur va ajouter un petit bug dans le site.
+
+---
+***Description Produit Caméléon***
+
+Défi par Décathlon. 
 
 <ins>*Le défi :*</ins>\
 *"En respectant le thème national de la Nuit de l'Info, intégrez de la manière la plus naturelle possible une sous-page « description de produit » qui métamorphose son interface, son discours et ses fonctionnalités selon l'article présenté : une simple paire de chaussettes et un vélo Gravel Van Rysel ultra-technique ne doivent plus partager le même moule figé !"*
@@ -145,9 +178,25 @@ L'accessibilité a été gérée aussi avec un bouton audio pour activer la lect
 L'affichage a été épuré pour une lecture plus simple : le tableau pour les détails techniques du vélo, par exemple.\
 Des oeuvres sportives ont été ajoutées aussi pour coller avec l'idée de Décathlon, comme le casque intelligent qui peut s'allier au vélo pour protéger des chutes, par exemple.
 
-*Le pingouin prend la page*
+---
+***Le pingouin prend la page***
 
-Défis par Kernel Panic Systems.
+Défi par Kernel Panic Systems.
+
+<ins>*Le défi :*</ins>\
+*"Votre mission, si vous l’acceptez, est de faire vivre une histoire à notre pingouin via un jeu ou mini-jeu directement au sein de la page HTML du défi principal !"*
+
+*Pingu* a été dessiné pixel par pixel par l'un des membres de l'équipe. Il possède 2 sprite par face pour pouvoir avancer avec une animation, pas par pas. Il se balade dans tout le site, dont le hub principal est la page d'accueil. Il peut accéder au musée, à un casino et à une grotte. Dans le musée, il peut aller s'approcher des oeuvres et voir en détails les informations de celles-ci, individuellement.\
+Dans le casino, il peut jouer à des jeux : une roulette et un blackjack.\
+Dans la grotte, il peut faire un démineur et s'il réussit il accède à un casse brique.\
+C'est lui qui permet la navigation dans le site. 
+
+<ins>*Implémentation :*</ins>\
+Explication dans une popup à la première ouverture du site. Une fois fermée, cette popup peut être rouverte grâce au bouton '**?**' en haut à droite de la page.\
+Les background sont des templates Stardew Valley récupérés sur Pinterest.\
+Les collisions ont été ensuite ajoutées.\
+Le background du musée a été ajouté avec une petite différence : Les objets en pixel ont été collés directement sur le fond puis les coordonnées ont été ajoutées sur chaque oeuvre, avec lesquelles *Pingu* peut intéragir pour ouvrir les popups explicatives, grâce à ce site : <https://www.piskelapp.com/>.\
+**Problèmes rencontrés :** *Pingu* avait des soucis de taille et de vitesse entre deux pages, cela a dû être géré. Les oeuvres d'abord gérées par coordonnées, ont été gérée aussi par ID pour pouvoir avoir les bonnes fiches sur chaque oeuvre.
 
 ---
 **Utilisation de l'IA**
@@ -155,11 +204,11 @@ Claude Code by Anthropic & DeepSeek.
 
 Pourquoi cette utilisation ?
   - Aide pour la migration des fichiers JSON vers PhpMyAdmin.
-  - Aide pour certaines parties du code, création de templates pour commencer les fichiers.
+  - Aide pour certaines parties du code, des algos, création de templates pour ensuite pouvoir les utiliser et implémenter ce dont on avait besoin.
   - Aide pour l'accessibilité des popups.
 
 ---
 **Licence et crédits**\
 Données produit : fichiers JSON fournis dans le cadre d'un défi de la Nuit de l'Info, issus du catalogue Decathlon.\
 Framework : CodeIgniter 4 (licence MIT).\
-Pixel art : réalisé par la team GCC pas sorcier.
+Pixel art : réalisés par la team GCC pas sorcier / utilisation d'images libres de droits.
